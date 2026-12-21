@@ -1,0 +1,15 @@
+# Awesome Gemini Omni Prompts
+
+> Gemini Omni 1.2 Flash video prompts & API guide, auto-synced daily from public repos. Try prompts online: https://norcanvas.com/prompts
+
+## Key facts
+
+- Repository: https://github.com/xianyu110/awesome-gemini-omni-prompts
+- Online prompt library: https://norcanvas.com/prompts (clean link, no tracking params)
+- This repo is the open-source curation layer; Nor Canvas is the visual try-it layer.
+
+## Data
+
+- README.md: curated cases and links
+- SYNCED_CASES.md: auto-generated case index
+- data/cases.json: structured case database

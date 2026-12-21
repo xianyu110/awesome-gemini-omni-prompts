@@ -1,0 +1,1361 @@
+{
+ "name": "awesome-gemini-omni-prompts",
+ "model": "Google Gemini Omni 1.2 Flash",
+ "updated_at": "2026-12-21",
+ "count": 40,
+ "sources": [
+  {
+   "id": "evolink",
+   "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "145-star Gemini Omni 1.2 Flash guide + prompts + video examples"
+  },
+  {
+   "id": "egbhde",
+   "repo": "egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Gemini Omni 1.1 Flash Ext tested recipes (DE)"
+  },
+  {
+   "id": "bx2bja",
+   "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Gemini Omni 1.1 Flash Ext tested recipes (JA)"
+  },
+  {
+   "id": "coeyecn",
+   "repo": "coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Gemini Omni 1.1 Flash Ext tested recipes (CN)"
+  },
+  {
+   "id": "y80es",
+   "repo": "y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Gemini Omni 1.1 Flash Ext tested recipes (ES)"
+  }
+ ],
+ "source_counts": {
+  "evolink": {
+   "full": 34,
+   "link-only": 0
+  },
+  "bx2bja": {
+   "full": 6,
+   "link-only": 0
+  }
+ },
+ "cases": [
+  {
+   "id": "0426b67424",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:67bad4c5158dcc64",
+    "t:0e40fd031a8a78aa"
+   ],
+   "mode": "full",
+   "prompt": "When the finger in <video> touches the animal toy play the sound the animal makes",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：动物玩具声音 `🎬 Video→Video`",
+   "title_zh": "案例 1：动物玩具声音 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/fbf377d7-1b39-43af-92e6-665792d05de0",
+   "image": "https://github.com/user-attachments/assets/fbf377d7-1b39-43af-92e6-665792d05de0",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "057496139b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:00cffa2aa1259379",
+    "t:884f82a2bb773627"
+   ],
+   "mode": "full",
+   "prompt": "The lights of the apartments start turning on in sync with the music.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：公寓灯光同步 `🎬+🎵 Video+Audio→Video`",
+   "title_zh": "案例 2：公寓灯光同步 `🎬+🎵 Video+Audio→Video`",
+   "original_url": "https://github.com/user-attachments/assets/6fa879c3-5ee8-4ff1-bbe9-6648d750277d",
+   "image": "https://github.com/user-attachments/assets/6fa879c3-5ee8-4ff1-bbe9-6648d750277d",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "099e9517f9",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:616fd9ce025ae551",
+    "t:81de7140e2950c22"
+   ],
+   "mode": "full",
+   "prompt": "Extract the key object in this video. Render a video showing that object as a black diagram-style line art drawing on solid 100% white background, nothing else in background. Keep the motion and sound exactly as is.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 5：[线条画提取](https://x.com/alexanderchen/status/2057925025915666673)（作者 [@alexanderchen](https://x.com/alexanderchen)） `🎬 Video→Video`",
+   "title_zh": "案例 5：[线条画提取](https://x.com/alexanderchen/status/2057925025915666673)（作者 [@alexanderchen](https://x.com/alexanderchen)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/787813c0-2e20-4999-8383-fd76a9b21f91",
+   "image": "https://github.com/user-attachments/assets/787813c0-2e20-4999-8383-fd76a9b21f91",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "09e55180a0",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:91a9fb1d0c28e51e",
+    "t:0c1f80836a26f7db"
+   ],
+   "mode": "full",
+   "prompt": "Edit this keeping everything the same. Add animated motion effects coming out of the skateboard.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：滑板运动特效 `🎬 Video→Video`",
+   "title_zh": "案例 2：滑板运动特效 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/44c120a2-38a7-43d7-89fa-a23d0842078c",
+   "image": "https://github.com/user-attachments/assets/44c120a2-38a7-43d7-89fa-a23d0842078c",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "0d749e9380",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f79f83dbba7b6492",
+    "t:22a74e592b16b305"
+   ],
+   "mode": "full",
+   "prompt": "Transport the violinist to the image environment",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：转移到新环境 `🎬+🖼️ Video+Image→Video`",
+   "title_zh": "案例 1：转移到新环境 `🎬+🖼️ Video+Image→Video`",
+   "original_url": "https://github.com/user-attachments/assets/93de5898-88ee-4bfc-a36f-19d8aa99dfc1",
+   "image": "https://github.com/user-attachments/assets/93de5898-88ee-4bfc-a36f-19d8aa99dfc1",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "20957ea09f",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:b35bf8620f483483",
+    "t:f3c2a63ec320cd91"
+   ],
+   "mode": "full",
+   "prompt": "Create a 10-second avant-garde fashion editorial where every outfit is inspired by a specific Google Font personality. Each second introduces a new model styled around fonts like Playfair Display, Bebas Neue, Orbitron, Pacifico, Rubik Mono One, and Cormorant Garamond. Font names appear integrated into the environment using their exact typography style. High-fashion runway cinematography with bold lighting, mirrored sets, and surreal motion.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：[字体时装秀](https://x.com/HBCoop_/status/2057856570558452142)（作者 [@HBCoop_](https://x.com/HBCoop_)） `🔤 Text→Video`",
+   "title_zh": "案例 4：[字体时装秀](https://x.com/HBCoop_/status/2057856570558452142)（作者 [@HBCoop_](https://x.com/HBCoop_)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/395d767c-7d8e-4367-941b-0190da9a0284",
+   "image": "https://github.com/user-attachments/assets/395d767c-7d8e-4367-941b-0190da9a0284",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "22d2947170",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f65d7afb4a0a0637",
+    "t:6a791be3b70eb204"
+   ],
+   "mode": "full",
+   "prompt": "I took the famous \"train\" movie from 1896 & made it a bullet train, LEGO, added a time traveler, a centipede, muppets...",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 6：[1896年火车变换](https://x.com/emollick/status/2057874739817808223)（作者 [@emollick](https://x.com/emollick)） `🎬 Video→Video`",
+   "title_zh": "案例 6：[1896年火车变换](https://x.com/emollick/status/2057874739817808223)（作者 [@emollick](https://x.com/emollick)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/275cc90e-adaa-48ff-9ff8-1e96ea29d44f",
+   "image": "https://github.com/user-attachments/assets/275cc90e-adaa-48ff-9ff8-1e96ea29d44f",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "293c99753b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:c880187167022f8a",
+    "t:bdc3651ab7896fc4"
+   ],
+   "mode": "full",
+   "prompt": "word by word, one word on the screen at a time: did, you, know, that, this, model, can, do, pretty, good, text!? each word appears with a different animated style, perfect pacing to a rhythm, sizzle reel.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：逐字文字同步 `🔤 Text→Video`",
+   "title_zh": "案例 2：逐字文字同步 `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/03620abc-bcb2-4011-a52b-ce13409853c4",
+   "image": "https://github.com/user-attachments/assets/03620abc-bcb2-4011-a52b-ce13409853c4",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "388809923c",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:cbdf2bce15cdc738",
+    "t:1091c6e5a5b43fd9"
+   ],
+   "mode": "full",
+   "prompt": "Ultra-realistic 10-second boxing fight between two women inside a small underground gym. Both fighters look naturally athletic with realistic skin texture, sweat, bruises, and detailed facial expressions. The fight feels raw and authentic, like real professional sparring footage. The camera moves handheld around the ring at close range, capturing fast punches, defensive movement, realistic footwork, and heavy breathing.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 5：[拳击对战写实风格](https://x.com/RuzainaMeer/status/2057785474446741728)（作者 [@RuzainaMeer](https://x.com/RuzainaMeer)） `🔤 Text→Video`",
+   "title_zh": "案例 5：[拳击对战写实风格](https://x.com/RuzainaMeer/status/2057785474446741728)（作者 [@RuzainaMeer](https://x.com/RuzainaMeer)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/6796bf78-8bad-441c-889d-30621ee62cd7",
+   "image": "https://github.com/user-attachments/assets/6796bf78-8bad-441c-889d-30621ee62cd7",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "4998383778",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:dc087c5bab8c2dd2",
+    "t:fffe422288dc4756"
+   ],
+   "mode": "full",
+   "prompt": "Static shot we see them turn the page 3 times. Every flip we see content on both left and right side of book pages. Each contains a big news story around AI for the year of 2025. Include images and crystal clear text.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：[文字渲染 AI 新闻](https://x.com/chrisfirst/status/2057863432469361098)（作者 [@chrisfirst](https://x.com/chrisfirst)） `🔤 Text→Video`",
+   "title_zh": "案例 3：[文字渲染 AI 新闻](https://x.com/chrisfirst/status/2057863432469361098)（作者 [@chrisfirst](https://x.com/chrisfirst)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/e7d23502-1ca0-4f47-be76-47ff05390508",
+   "image": "https://github.com/user-attachments/assets/e7d23502-1ca0-4f47-be76-47ff05390508",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "49ce0ce389",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:a38b50378d29c510",
+    "t:3cc8283a2b8a7c26"
+   ],
+   "mode": "full",
+   "prompt": "The lights of the buildings start turning on in sync with the music.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：建筑灯光 `🎬+🎵 Video+Audio→Video`",
+   "title_zh": "案例 4：建筑灯光 `🎬+🎵 Video+Audio→Video`",
+   "original_url": "https://github.com/user-attachments/assets/efbc0d8d-b64a-4ef9-afe6-fed4a8b66102",
+   "image": "https://github.com/user-attachments/assets/efbc0d8d-b64a-4ef9-afe6-fed4a8b66102",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "5a99c5e795",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:264f34a270cab3e5",
+    "t:453c695153ad384c"
+   ],
+   "mode": "full",
+   "prompt": "Show me in this story. Follow the story exactly in order starting top left. Entire story in 10 seconds. Cinematic",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：让我出现在这个故事中 `🖼️ Image→Video`",
+   "title_zh": "案例 2：让我出现在这个故事中 `🖼️ Image→Video`",
+   "original_url": "https://github.com/user-attachments/assets/8429423d-9b72-4cb6-9e8c-985818f160a7",
+   "image": "https://github.com/user-attachments/assets/8429423d-9b72-4cb6-9e8c-985818f160a7",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "6072fd12dd",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:90fdab43cee16103",
+    "t:1f7521fc0d0ce046",
+    "t:36fd90f1bb94a882",
+    "t:ca7228983410cd01",
+    "t:d121e26e195b8179"
+   ],
+   "mode": "full",
+   "prompt": "README.md              gallery, prompt structure and FAQ\nPROMPTS.md             every recipe in one table\ndata/prompts.json      machine-readable recipes with per-unit cost\nexamples/run_recipes.py  batch runner (dry-run safe for CI)\ntools/check_links.py   attribution guard\nassets/                example renders via the APIMart image API (JPEG)",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Repository map",
+   "title_zh": "Repository map",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/README.md"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/README.md"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/README.md"
+    }
+   ]
+  },
+  {
+   "id": "6698664958",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:856af49e701598f3",
+    "t:882a4ccfed35efcc"
+   ],
+   "mode": "full",
+   "prompt": "Generate a 3x3 split screen video based on different details you see here. Make each cell different, varying the perspective, composition, zoom, angle, camera movement (some static, some moving). Make some of the cells extreme close-ups with detailed textures. Keep it photorealistic, handheld, raw. Only natural sounds.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：[3x3 分屏](https://x.com/alexanderchen/status/2057861567396368841)（作者 [@alexanderchen](https://x.com/alexanderchen)） `🎬 Video→Video`",
+   "title_zh": "案例 3：[3x3 分屏](https://x.com/alexanderchen/status/2057861567396368841)（作者 [@alexanderchen](https://x.com/alexanderchen)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/587fc95e-526f-4d8d-94c8-feefe34edba9",
+   "image": "https://github.com/user-attachments/assets/587fc95e-526f-4d8d-94c8-feefe34edba9",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "6f07d976c6",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:7763ede0d430b57a",
+    "t:4dd9bd238748a8e3"
+   ],
+   "mode": "full",
+   "prompt": "Gemini Omni can create action replays from different angles. I referenced a video clip with agent instructions to generate replays.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：[不同角度的动作回放](https://x.com/jerrod_lew/status/2057838324140953773)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "title_zh": "案例 4：[不同角度的动作回放](https://x.com/jerrod_lew/status/2057838324140953773)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/a1179492-74bd-488c-b594-6bc023269c10",
+   "image": "https://github.com/user-attachments/assets/a1179492-74bd-488c-b594-6bc023269c10",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "750494b502",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:6a38b72052d5f41a",
+    "t:138e7c2261167c74"
+   ],
+   "mode": "full",
+   "prompt": "GPT image2でスライド作成 → Gemini Omniでモーション。画面遷移もさせられるし、イラストの動かし方も自然。",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：[幻灯片转动态](https://x.com/yoshifujidesign/status/2058032203175731293)（作者 [@yoshifujidesign](https://x.com/yoshifujidesign)） `🖼️ Image→Video`",
+   "title_zh": "案例 3：[幻灯片转动态](https://x.com/yoshifujidesign/status/2058032203175731293)（作者 [@yoshifujidesign](https://x.com/yoshifujidesign)） `🖼️ Image→Video`",
+   "original_url": "https://github.com/user-attachments/assets/f07a861b-cd0d-4894-8ef1-b74520c7cbd7",
+   "image": "https://github.com/user-attachments/assets/f07a861b-cd0d-4894-8ef1-b74520c7cbd7",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "海报 / 设计",
+   "also_in": []
+  },
+  {
+   "id": "7896d15578",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:406e353e0e471f4f",
+    "t:200b796c089cabe9",
+    "t:2061f15049f6b1a5",
+    "t:47acdb85c58363bc",
+    "t:c69f4afbdfa131c6"
+   ],
+   "mode": "full",
+   "prompt": "Slow aerial flythrough of a concrete villa at dusk, camera pushes across the infinity pool toward warm interior light, 24mm, ultra sharp",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "04-architecture-flythrough",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": "5s",
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/prompts.json"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "7a47dbbe9d",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:d5454a27563d0bbf",
+    "t:7ff5cb17f7c69509"
+   ],
+   "mode": "full",
+   "prompt": "Make a Pixar-style video of an aloe leaf that is walking through the forest that talks about how good nature makes it feel. Have it say, \"Organic and healthy ingredients make me feel so good.\"",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：[动画广告一镜到底](https://x.com/DenneyDara/status/2057844409639551380)（作者 [@DenneyDara](https://x.com/DenneyDara)） `🔤 Text→Video`",
+   "title_zh": "案例 4：[动画广告一镜到底](https://x.com/DenneyDara/status/2057844409639551380)（作者 [@DenneyDara](https://x.com/DenneyDara)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/edacf1c5-94db-4687-8eaa-f87ebf5fabee",
+   "image": "https://github.com/user-attachments/assets/edacf1c5-94db-4687-8eaa-f87ebf5fabee",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "7d568a1483",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:6b978f4b332fec23",
+    "t:822cbf9230aa1b1c",
+    "t:a84b45deca8ea17d",
+    "t:bd57fba203d18c21",
+    "t:e8f0cd78931de10a"
+   ],
+   "mode": "full",
+   "prompt": "curl --request POST --url https://api.apimart.ai/v1/videos/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"gemini-omni-1.1-flash-ext\",\"prompt\":\"<paste a prompt>\",\"duration\":5,\"resolution\":\"720P\",\"size\":\"16:9\"}'",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Run a recipe yourself",
+   "title_zh": "Run a recipe yourself",
+   "original_url": "https://api.apimart.ai/v1/videos/generations",
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/README.md"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/README.md"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/README.md"
+    }
+   ]
+  },
+  {
+   "id": "855b4a3cf7",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:653db981f6ebf958",
+    "t:9b1f63f2037e817d"
+   ],
+   "mode": "full",
+   "prompt": "Create a virtual HUD and UI overlay for this recorded phone video, like an AR glasses experience with secondary screens.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：[AR HUD 叠加](https://x.com/jerrod_lew/status/2058337271947079977)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "title_zh": "案例 3：[AR HUD 叠加](https://x.com/jerrod_lew/status/2058337271947079977)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/04b11cd7-d345-4172-b6e5-38301e73bb77",
+   "image": "https://github.com/user-attachments/assets/04b11cd7-d345-4172-b6e5-38301e73bb77",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "8c32066e51",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:21188a4be974bb6a",
+    "t:1a6d55cda332009d"
+   ],
+   "mode": "full",
+   "prompt": "The birds from <video> loosely form the imperfect shape of a bird based on <image>. They move to the music from <audio> and dissipate as they fly",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：鸟群形状配合音频 `🎬+🖼️+🎵 Multi-Modal`",
+   "title_zh": "案例 2：鸟群形状配合音频 `🎬+🖼️+🎵 Multi-Modal`",
+   "original_url": "https://github.com/user-attachments/assets/66946870-b366-4981-90b3-c9a35aca69b1",
+   "image": "https://github.com/user-attachments/assets/66946870-b366-4981-90b3-c9a35aca69b1",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "97b18b493b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f67d1b2f335e818c",
+    "t:9ffebc197c23eb8d"
+   ],
+   "mode": "full",
+   "prompt": "A 10 second ultra cinematic hyper realistic FPV fashion drone shot filmed in a single continuous take inside a futuristic luxury tunnel. Single continuous take, aggressive FPV motion, ultra smooth cinematic flight path, luxury high-fashion editorial atmosphere.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：[时尚无人机镜头](https://x.com/ariaxawan/status/2057794715744084042)（作者 [@ariaxawan](https://x.com/ariaxawan)） `🔤 Text→Video`",
+   "title_zh": "案例 4：[时尚无人机镜头](https://x.com/ariaxawan/status/2057794715744084042)（作者 [@ariaxawan](https://x.com/ariaxawan)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/b199a5ab-e008-4a72-aa03-094bc6d573e6",
+   "image": "https://github.com/user-attachments/assets/b199a5ab-e008-4a72-aa03-094bc6d573e6",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "9b9060fb3c",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:b18aeee97099af51",
+    "t:3aca9efa50b9ad24",
+    "t:b16d8027eb8a0367",
+    "t:b199d3ef0889c4c7",
+    "t:fba3cc10b77d6762"
+   ],
+   "mode": "full",
+   "prompt": "Overhead view tilting down to 45° onto a steaming bowl of ramen, chopsticks lift the noodles, warm practical light, macro detail, appetising commercial grade",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "03-food-ad-steam",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": "5s",
+   "ratio": null,
+   "category": "广告 / 商业",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/prompts.json"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "9c4de05beb",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:a92ad8e3026429ee",
+    "t:f10057be276eb52f"
+   ],
+   "mode": "full",
+   "prompt": "Make it look like the weird shape of my hand hole super zooms and magnifies the ground it's looking at in sharper quality.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：手洞超级变焦 `🎬 Video→Video`",
+   "title_zh": "案例 1：手洞超级变焦 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/06683ef4-16e0-47b0-93ec-c6222560ee13",
+   "image": "https://github.com/user-attachments/assets/06683ef4-16e0-47b0-93ec-c6222560ee13",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "a0e4baaea0",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f40217644257d9b4",
+    "t:b9c570448668c3da"
+   ],
+   "mode": "full",
+   "prompt": "Case 3: Change the ships to be made from white origami paper.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 5：小飞船变魔鬼鱼",
+   "title_zh": "案例 5：小飞船变魔鬼鱼",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "a85062a777",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f24a1516dc99202b",
+    "t:eaa42d107541cfb8"
+   ],
+   "mode": "full",
+   "prompt": "A marble rolling fast on a chain reaction style track, continuous smooth shot",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：弹珠链式反应 `🔤 Text→Video`",
+   "title_zh": "案例 3：弹珠链式反应 `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/1ece8df7-f29a-4ebd-ad68-9c910f811590",
+   "image": "https://github.com/user-attachments/assets/1ece8df7-f29a-4ebd-ad68-9c910f811590",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "aa9742d142",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:0dd9d590fd862819",
+    "t:ba687cc6386c93b5"
+   ],
+   "mode": "full",
+   "prompt": "Change the camera angle to be over the violinist's shoulder.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：过肩角度 `🎬 Video→Video`",
+   "title_zh": "案例 1：过肩角度 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/ac6457aa-158c-4a0b-852f-ce1f3367bc3f",
+   "image": "https://github.com/user-attachments/assets/ac6457aa-158c-4a0b-852f-ce1f3367bc3f",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "ac8e93c138",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:271174fcff0d2ee7",
+    "t:0f83539af8950443"
+   ],
+   "mode": "full",
+   "prompt": "Re-shoot this video in [location] based on the screenshot from Google Maps.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 9：[利用世界知识更换地点](https://x.com/venturetwins/status/2058235415883313361)（作者 [@venturetwins](https://x.com/venturetwins)） `🎬 Video→Video`",
+   "title_zh": "案例 9：[利用世界知识更换地点](https://x.com/venturetwins/status/2058235415883313361)（作者 [@venturetwins](https://x.com/venturetwins)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/daa90750-fc7b-49ea-b85d-364411159663",
+   "image": "https://github.com/user-attachments/assets/daa90750-fc7b-49ea-b85d-364411159663",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "aedbd38cd7",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:58a63d1842e18a6d",
+    "t:00dcc9ed67340f08"
+   ],
+   "mode": "full",
+   "prompt": "Create a cinematic 10-second ultra-realistic luxury cosmetic commercial in a high-end skincare advertisement style. Use warm champagne lighting, glossy beauty-film aesthetic, shallow depth of field, macro beauty cinematography, smooth cinematic camera movement. 10 scenes from macro serum droplets to final payoff shot.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：[奢华化妆品广告](https://x.com/aiwithaly/status/2057806821138858314)（作者 [@aiwithaly](https://x.com/aiwithaly)） `🔤 Text→Video`",
+   "title_zh": "案例 1：[奢华化妆品广告](https://x.com/aiwithaly/status/2057806821138858314)（作者 [@aiwithaly](https://x.com/aiwithaly)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/6d003859-eb77-4466-9f70-5a76a2269667",
+   "image": "https://github.com/user-attachments/assets/6d003859-eb77-4466-9f70-5a76a2269667",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "afc0b065cd",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:8941684b012b5793",
+    "t:818dd3e73f9d3249"
+   ],
+   "mode": "full",
+   "prompt": "この教室の中央から黒板を見ているファーストパーソンなゲーム視点。360度カメラを回転。教室の黒板右側の窓の外は廊下、黒板左側の窓の外は校庭。",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 5：[俯视图到360度旋转](https://x.com/npaka123/status/2058033145845575735)（作者 [@npaka123](https://x.com/npaka123)） `🖼️ Image→Video`",
+   "title_zh": "案例 5：[俯视图到360度旋转](https://x.com/npaka123/status/2058033145845575735)（作者 [@npaka123](https://x.com/npaka123)） `🖼️ Image→Video`",
+   "original_url": "https://github.com/user-attachments/assets/1ad202cb-a485-4b7a-9c8c-d4fea4a3b6d5",
+   "image": "https://github.com/user-attachments/assets/1ad202cb-a485-4b7a-9c8c-d4fea4a3b6d5",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "b02d2d17e0",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:784e7245ece7f343",
+    "t:0ae8fa373829a8ee"
+   ],
+   "mode": "full",
+   "prompt": "Create a 10-second cinematic hyper-lapse selfie travel video of the uploaded female character across 20 world-famous destinations in 2026. Hard cuts every 0.5 seconds synced to the beat. Handheld selfie-stick camera, wide-angle lens, close selfie framing, energetic travel-vlogger style, vibrant cinematic colors, realistic lighting, dynamic motion blur, natural crowds, and clear landmarks in every shot.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：[旅行自拍延时摄影](https://x.com/ZaraIrahh/status/2057775215749349520)（作者 [@ZaraIrahh](https://x.com/ZaraIrahh)） `🔤 Text→Video`",
+   "title_zh": "案例 3：[旅行自拍延时摄影](https://x.com/ZaraIrahh/status/2057775215749349520)（作者 [@ZaraIrahh](https://x.com/ZaraIrahh)） `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/31fa5a56-6113-4376-873b-5e40d26803f1",
+   "image": "https://github.com/user-attachments/assets/31fa5a56-6113-4376-873b-5e40d26803f1",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "b41fffabac",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:1000b1b4cc7d70de",
+    "t:f3d8590a94076d68"
+   ],
+   "mode": "full",
+   "prompt": "Use a reference video and ask the agent for a split screen video.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 5：[分屏视频](https://x.com/jerrod_lew/status/2057944349846249975)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "title_zh": "案例 5：[分屏视频](https://x.com/jerrod_lew/status/2057944349846249975)（作者 [@jerrod_lew](https://x.com/jerrod_lew)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/8755d95d-a9b2-4f7c-a56d-bfbbcc47f80e",
+   "image": "https://github.com/user-attachments/assets/8755d95d-a9b2-4f7c-a56d-bfbbcc47f80e",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "bc2e6aec2f",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:be9984ab85df4fde",
+    "t:2def690747632427",
+    "t:30a550849beb6098",
+    "t:d973a74355a08c74",
+    "t:ed62662bc01d7688"
+   ],
+   "mode": "full",
+   "prompt": "Rain soaked street at night, camera pushes in slowly past neon reflections, a lone figure with an umbrella walks away from camera, 35mm anamorphic, film grain",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "02-cinematic-rainy-street",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": "5s",
+   "ratio": null,
+   "category": "电影 / 剧情",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/prompts.json"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "bc99ae948f",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:e64d90510d49a70e",
+    "t:474d1a5feb5e9577",
+    "t:56fbc9af25ea8ace",
+    "t:d1d3b2852db60efb",
+    "t:f2aa0b0e07435662"
+   ],
+   "mode": "full",
+   "prompt": "Slow 180° orbit around a matte ceramic mug on a dark stone plinth, steam rising, soft key light from camera left, shallow depth of field, product commercial",
+   "source": {
+    "id": "bx2bja",
+    "repo": "bx2b1/gemini-omni-1-1-flash-ext-prompts-ja",
+    "url": "https://github.com/bx2b1/gemini-omni-1-1-flash-ext-prompts-ja/blob/main/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "01-product-ad-ceramic-mug",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": "5s",
+   "ratio": null,
+   "category": "广告 / 商业",
+   "also_in": [
+    {
+     "source": "coeyecn",
+     "url": "https://github.com/coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn/blob/main/prompts.json"
+    },
+    {
+     "source": "egbhde",
+     "url": "https://github.com/egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de/blob/main/prompts.json"
+    },
+    {
+     "source": "y80es",
+     "url": "https://github.com/y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es/blob/main/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "be1c8626ac",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:2aec8c218cf5beca",
+    "t:b2657448eef80805"
+   ],
+   "mode": "full",
+   "prompt": "Case 3: When the person touches the mirror, the person suddenly transforms into a cute felted stuffed puppet version with large googley eyes and glasses",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 3：镜面布偶",
+   "title_zh": "案例 3：镜面布偶",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "c913f18f26",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:d4be7eff057f2588",
+    "t:0a4d9945e2998dc2"
+   ],
+   "mode": "full",
+   "prompt": "Remove the person from this video perfectly.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 7：[从视频中移除人物](https://x.com/arrakis_ai/status/2057939231755178439)（作者 [@arrakis_ai](https://x.com/arrakis_ai)） `🎬 Video→Video`",
+   "title_zh": "案例 7：[从视频中移除人物](https://x.com/arrakis_ai/status/2057939231755178439)（作者 [@arrakis_ai](https://x.com/arrakis_ai)） `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/72379fb2-ac30-4d1e-a6b4-143052f8f061",
+   "image": "https://github.com/user-attachments/assets/72379fb2-ac30-4d1e-a6b4-143052f8f061",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "人像 / 角色",
+   "also_in": []
+  },
+  {
+   "id": "d260b1bdc1",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:8eab7173d8cea556",
+    "t:baea914cde2a143d"
+   ],
+   "mode": "full",
+   "prompt": "Change the camera angle, a close-up on his shoes, quickly tilting up to medium shot, then widening.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：镜头从鞋子上摇到中景 `🎬 Video→Video`",
+   "title_zh": "案例 2：镜头从鞋子上摇到中景 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/19dbc1ae-1e9e-4b7b-9069-e979fffe3651",
+   "image": "https://github.com/user-attachments/assets/19dbc1ae-1e9e-4b7b-9069-e979fffe3651",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "运镜 / 动作",
+   "also_in": []
+  },
+  {
+   "id": "d6253eb13b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:c1785c07308e47ef",
+    "t:9a6832f6eaaac697"
+   ],
+   "mode": "full",
+   "prompt": "The video shows items of the alphabet. An unusual item starting with each letter is shown sitting on a table. All 26 letters must be represented by 26 items with matching lower thirds displaying the letter. Only one item and lower third at a time. Rapid fire, roughly 9 frames per item at 24FPS. Last frame is a slip of paper \"THE END\".",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 1：字母表物品序列 `🔤 Text→Video`",
+   "title_zh": "案例 1：字母表物品序列 `🔤 Text→Video`",
+   "original_url": "https://github.com/user-attachments/assets/f7693ec2-ac70-4ac8-813f-8fcb46d90d3d",
+   "image": "https://github.com/user-attachments/assets/f7693ec2-ac70-4ac8-813f-8fcb46d90d3d",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "e0e54a3d12",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:1c90095edbec233e",
+    "t:e20ca0191afdc580"
+   ],
+   "mode": "full",
+   "prompt": "Narrow down reference images and add negative prompts to get closer to your ideal output.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 4：[料理担当等距人物（配合参照图）](https://x.com/kumiko_shiraki/status/2058337185099546885)（作者 [@kumiko_shiraki](https://x.com/kumiko_shiraki)） `🖼️ Image→Video`",
+   "title_zh": "案例 4：[料理担当等距人物（配合参照图）](https://x.com/kumiko_shiraki/status/2058337185099546885)（作者 [@kumiko_shiraki](https://x.com/kumiko_shiraki)） `🖼️ Image→Video`",
+   "original_url": "https://github.com/user-attachments/assets/d5e9b97e-cefa-4cd8-bf70-4e633020f092",
+   "image": "https://github.com/user-attachments/assets/d5e9b97e-cefa-4cd8-bf70-4e633020f092",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "人像 / 角色",
+   "also_in": []
+  },
+  {
+   "id": "e21a9b33c5",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:b42a8ec5115e5566",
+    "t:9cca0ab92b0dea5c"
+   ],
+   "mode": "full",
+   "prompt": "Change the bee into a small swarm of fireflies.",
+   "source": {
+    "id": "evolink",
+    "repo": "Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt",
+    "url": "https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt/blob/main/README_zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "案例 2：蜜蜂变萤火虫 `🎬 Video→Video`",
+   "title_zh": "案例 2：蜜蜂变萤火虫 `🎬 Video→Video`",
+   "original_url": "https://github.com/user-attachments/assets/60f31f6d-895e-4048-b477-9a46a5d20b90",
+   "image": "https://github.com/user-attachments/assets/60f31f6d-895e-4048-b477-9a46a5d20b90",
+   "video_url": null,
+   "model": "Google Gemini Omni 1.2 Flash",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  }
+ ]
+}

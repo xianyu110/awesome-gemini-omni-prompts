@@ -1,0 +1,31 @@
+{
+ "added": 36,
+ "total": 40,
+ "sources": {
+  "evolink": {
+   "status": "ok",
+   "parsed": 34,
+   "mode": "full"
+  },
+  "egbhde": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  },
+  "bx2bja": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  },
+  "coeyecn": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  },
+  "y80es": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  }
+ }
+}

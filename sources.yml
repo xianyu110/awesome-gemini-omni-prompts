@@ -1,0 +1,43 @@
+# Upstream sources for the Google Gemini Omni 1.2 Flash prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: evolink
+  repo: Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 145-star Gemini Omni 1.2 Flash guide + prompts + video examples
+
+- id: egbhde
+  repo: egbh9o4r/gemini-omni-1-1-flash-ext-prompts-de
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Gemini Omni 1.1 Flash Ext tested recipes (DE)
+
+- id: bx2bja
+  repo: bx2b1/gemini-omni-1-1-flash-ext-prompts-ja
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Gemini Omni 1.1 Flash Ext tested recipes (JA)
+
+- id: coeyecn
+  repo: coeye-4kanfy/gemini-omni-1-1-flash-ext-prompts-cn
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Gemini Omni 1.1 Flash Ext tested recipes (CN)
+
+- id: y80es
+  repo: y80kwsn0mp80/gemini-omni-1-1-flash-ext-prompts-es
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Gemini Omni 1.1 Flash Ext tested recipes (ES)
